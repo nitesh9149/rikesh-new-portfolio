@@ -7,7 +7,7 @@
     "url": "https://twitter.com/shadcn"
   },
   "engines": {
-    "node": "18.x"
+    "node": "26.x"
   },
   "scripts": {
     "dev": "concurrently \"contentlayer dev\" \"next dev\"",
