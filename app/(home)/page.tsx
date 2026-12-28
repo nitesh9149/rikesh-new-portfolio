@@ -178,9 +178,6 @@ export default async function IndexPage() {
             <span className="font-bold">Extraordinary Together</span> with
             seamless <span className="font-bold">Designs</span>.
           </h2>
-          <button className="rounded-[50px] bg-[#7A87FB] px-8 py-4 text-xs font-semibold">
-            GET IN TOUCH
-          </button>
         </div>
         <div className="flex gap-16">
           <div className="flex flex-col gap-8">
@@ -203,13 +200,13 @@ export default async function IndexPage() {
             </h3>
             <ul className="space-y-2">
               <li className="text-sm">
-                <a href="#">HOME</a>
+                <a href="#header">HOME</a>
               </li>
               <li className="text-sm">
-                <a href="#">ABOUT</a>
+                <a href="#info">ABOUT</a>
               </li>
               <li className="text-sm">
-                <a href="#">WORKS</a>
+                <a href="#products">WORKS</a>
               </li>
             </ul>
           </div>

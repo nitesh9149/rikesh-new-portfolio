@@ -112,6 +112,11 @@
   * {
     @apply border-border;
   }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
   body {
     font-feature-settings: "rlig" 1, "calt" 1;
   }

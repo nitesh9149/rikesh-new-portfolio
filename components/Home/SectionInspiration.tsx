@@ -17,61 +17,50 @@ export default function SectionInspiration() {
         <div className="mt-8 flex flex-wrap justify-center gap-2">
           {[
             {
-              name: "midudev",
+              name: "Jesse Showalter",
               site: {
-                name: "YouTube | Twitch",
-                url: "https://www.youtube.com/c/midudev",
+                name: "YouTube",
+                url: "https://www.youtube.com/channel/UCvBGFeXbBrq3W9_0oNLJREQ",
               },
-              lang: "es",
               image: "/images/inspiration/image1.png",
             },
             {
-              name: "serudda",
-              lang: "es",
+              name: "Arash Ahadzadeh",
               site: {
-                name: "YouTube | Twitch",
-                url: "https://www.youtube.com/@serudda",
+                name: "YouTube",
+                url: "https://www.youtube.com/channel/UC_NhYYzcpz9QJZGm1nr0fWg/videos",
               },
               image: "/images/inspiration/image2.png",
             },
             {
-              name: "Silicon Valley Girl",
-              lang: "en",
+              name: "Zander Whitehurst",
               site: {
                 name: "YouTube",
-                url: "https://www.youtube.com/@SiliconValleyGirl",
+                url: "https://www.youtube.com/@zander_whitehurst",
               },
               image: "/images/inspiration/image3.png",
             },
             {
-              name: "levelsio",
-              lang: "en",
+              name: "Arun Rupesh Maini",
               site: {
-                name: "Twitter",
-                url: "https://twitter.com/levelsio",
+                name: "YouTube",
+                url: "https://www.youtube.com/Mrwhosetheboss",
               },
               image: "/images/inspiration/image4.png",
             },
-            // {
-            //   name: "Will Paterson",
-            //   image:
-            //     "https://yt3.googleusercontent.com/DDLvg8hqosLtGnXUdtb0OhfBEXhK80aIeQWj2iC3XqA7vA3Cdtcfc0W-Ffd0jGQtSjemMHh2Cg=s176-c-k-c0x00ffffff-no-rj",
-            // },
             {
-              name: "oguzyagizkara",
-              lang: "en",
+              name: "Unmesh Dinda",
               site: {
-                name: "Twitter",
-                url: "https://twitter.com/oguzyagizkara",
+                name: "YouTube",
+                url: "https://www.youtube.com/@PiXimperfect",
               },
               image: "/images/inspiration/image5.png",
             },
             {
-              name: "Diego Fernandes", // Rocketseat
-              lang: "pt",
+              name: "Dhruv Rathee",
               site: {
-                name: "Youtube",
-                url: "https://www.youtube.com/@rocketseat",
+                name: "YouTube",
+                url: "https://www.youtube.com/@dhruvrathee",
               },
               image: "/images/inspiration/image6.png",
             },
@@ -91,11 +80,11 @@ export default function SectionInspiration() {
                   <div className="flex  space-x-4">
                     <Avatar>
                       <AvatarImage src={item.image} />
-                      <AvatarFallback>VC</AvatarFallback>
+                      <AvatarFallback>{item.name[0]}</AvatarFallback>
                     </Avatar>
                     <div className="space-y-1 text-left">
                       <h4 className="text-sm font-semibold">
-                        @{item.name} | {item.lang.toUpperCase()}
+                        {item.name}
                       </h4>
                       <p className="text-sm">{item.site?.name}</p>
                       <div className="flex items-center pt-2">
