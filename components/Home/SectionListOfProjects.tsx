@@ -16,7 +16,8 @@ export default function SectionListOfProjects() {
         </p>
       </div>
       <Link
-        href="#"
+        href="https://www.karobarapp.com/"
+        target="_blank"
         className={
           "group col-span-full cursor-pointer rounded-3xl border-2 border-dashed border-gray-400/20 transition-all"
         }
@@ -51,7 +52,8 @@ export default function SectionListOfProjects() {
       </Link>
 
       <Link
-        href="#"
+        href="https://trackon-gps.com/"
+        target="_blank"
         className={
           "group col-span-1 cursor-pointer rounded-3xl border-2 border-dashed border-gray-400/20"
         }
@@ -64,7 +66,7 @@ export default function SectionListOfProjects() {
           <div className="max-w-lg overflow-hidden rounded-3xl border bg-muted">
             <Image
               src="/images/trackon.png"
-              alt="Karobar Web"
+              alt="Trackon GPS website"
               width={490}
               height={360}
             />
@@ -88,7 +90,8 @@ export default function SectionListOfProjects() {
       </Link>
 
       <Link
-        href="#"
+        href="https://www.nyef.org.np/"
+        target="_blank"
         className={
           "group col-span-1 cursor-pointer rounded-3xl border-2 border-dashed border-gray-400/20"
         }
@@ -101,7 +104,7 @@ export default function SectionListOfProjects() {
           <div className="max-w-lg overflow-hidden rounded-3xl border bg-muted">
             <Image
               src="/images/nyef.png"
-              alt="Karobar Web"
+              alt="NYEF website"
               width={490}
               height={360}
             />
@@ -122,7 +125,8 @@ export default function SectionListOfProjects() {
       </Link>
 
       <Link
-        href="#"
+        href="https://yaketyyakhostel.com/"
+        target="_blank"
         className={
           "group col-span-full cursor-pointer rounded-3xl border-2 border-dashed border-gray-400/20 transition-all"
         }
@@ -135,7 +139,7 @@ export default function SectionListOfProjects() {
           <div className="overflow-hidden rounded-3xl border bg-muted">
             <Image
               src="/images/yakety-big.png"
-              alt="Karobar Web"
+              alt="Yakety Yak Hostel website"
               width={1013}
               height={570}
             />

@@ -91,14 +91,15 @@ export default function SectionBento() {
           <p className="mb-4 mt-2">BUSINESS SOFTWARE</p>
           <div className="flex justify-center gap-4">
             <Link
-              href={"#"}
+              href="https://www.karobarapp.com/"
               target="_blank"
               className="rounded-3xl border border-white/50 bg-black/20 px-4 py-2 text-sm"
             >
               Visit Website
             </Link>
             <Link
-              href={"#"}
+              href="https://qwik.one/mcaLPw"
+              target="_blank"
               className="rounded-3xl border border-white/50 bg-black/20 px-4 py-2 text-sm"
             >
               Download
